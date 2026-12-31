@@ -1,0 +1,215 @@
+{
+ "flow_id": "ZGO8xvLIPQ5DYQ1NX6Xj",
+ "models": {
+  "sfx": "eleven_text_to_sound_v3",
+  "music": "eleven_music_v2_5"
+ },
+ "note": "Raw takes in this folder; game copies in art/audio were trimmed, faded and loudness-levelled (sfx) or cut to a beat-aligned crossfaded loop (music) \u2014 see BUILD_NOTES v4.20.",
+ "files": [
+  {
+   "name": "music_battle",
+   "session_id": "WQmlstDUKBvuILSffxLq"
+  },
+  {
+   "name": "music_boss",
+   "session_id": "2l22n0JxsIYE0lwRIAYx"
+  },
+  {
+   "name": "sfx_spell_heavy_blow",
+   "session_id": "eYTnTf1cqs8mUTV90zdO"
+  },
+  {
+   "name": "sfx_spell_shield_wall",
+   "session_id": "H8jMg09ZHVrFE7Qxn3Cs"
+  },
+  {
+   "name": "sfx_spell_shield_bash",
+   "session_id": "vnrXbu4Nj7MXSl4weBbS"
+  },
+  {
+   "name": "sfx_spell_vine_snare",
+   "session_id": "Nw8sygj8LjDbgirtwkyd"
+  },
+  {
+   "name": "sfx_spell_wild_growth",
+   "session_id": "vPPvrVzpmxRrBr9tZtE9"
+  },
+  {
+   "name": "sfx_spell_overgrow",
+   "session_id": "RMGuXfz1KseZnU0iQAk6"
+  },
+  {
+   "name": "sfx_spell_magic_missile",
+   "session_id": "jm8c48W6a9w9gzGSmrev"
+  },
+  {
+   "name": "sfx_spell_arcane_nova",
+   "session_id": "W5peihCx82kndJEmZ8ot"
+  },
+  {
+   "name": "sfx_spell_transmute",
+   "session_id": "ONdRrNK74gie3AL8CXRb"
+  },
+  {
+   "name": "sfx_spell_cure_wounds",
+   "session_id": "y0jXHjFv0Z5S4iyQxniO"
+  },
+  {
+   "name": "sfx_spell_smite",
+   "session_id": "REqwRAiDZMbEKWfixzgA"
+  },
+  {
+   "name": "sfx_spell_blessing",
+   "session_id": "pw6X5ORTO3Ge9hLj8jG8"
+  },
+  {
+   "name": "sfx_spell_poison_shiv",
+   "session_id": "99t8mIjNPsfZd9exwbNc"
+  },
+  {
+   "name": "sfx_spell_sneak_attack",
+   "session_id": "UKjhsAaDZUel4BCyg3Q0"
+  },
+  {
+   "name": "sfx_spell_smoke_bomb",
+   "session_id": "d0XWmgj6EyMnoV4yz1W8"
+  },
+  {
+   "name": "sfx_foe_bite",
+   "session_id": "xNGoMWfzAwD4kPJDPVDn"
+  },
+  {
+   "name": "sfx_foe_lunge",
+   "session_id": "zfN1LDmG2WNiymJGRZGR"
+  },
+  {
+   "name": "sfx_foe_swarm",
+   "session_id": "x9JDMDg0JU8tZTdQAwS6"
+  },
+  {
+   "name": "sfx_foe_dive",
+   "session_id": "WmV23hZBT7ofM9LF5j1b"
+  },
+  {
+   "name": "sfx_foe_screech",
+   "session_id": "k07YqlRe6hFe93JsxQrx"
+  },
+  {
+   "name": "sfx_foe_slam",
+   "session_id": "WcH1jmu5QDDyhUPndNq4"
+  },
+  {
+   "name": "sfx_foe_crash",
+   "session_id": "FP2EUSCZYJzfCvniy0r3"
+  },
+  {
+   "name": "sfx_foe_brand",
+   "session_id": "K4TTJDojU2hPD1A1ovhm"
+  },
+  {
+   "name": "sfx_foe_bell",
+   "session_id": "J3Q0g77mKeBmCAjaAMmN"
+  },
+  {
+   "name": "sfx_foe_reckon",
+   "session_id": "dHuA8eHNPXGKL9iL7cpk"
+  },
+  {
+   "name": "sfx_foe_glare",
+   "session_id": "umk0QZHBY7WLT0PKe0fm"
+  },
+  {
+   "name": "sfx_foe_lance",
+   "session_id": "buRgmiY2P9ueOX6h0uHE"
+  },
+  {
+   "name": "sfx_foe_trample",
+   "session_id": "GHAbj4ZtYdV2co4wzbK0"
+  },
+  {
+   "name": "sfx_foe_quake",
+   "session_id": "5iDkk5TofaEBs6QSdtyz"
+  },
+  {
+   "name": "sfx_foe_mend",
+   "session_id": "tz3S5b2nQwGQD6vVCWwb"
+  },
+  {
+   "name": "sfx_foe_kindle",
+   "session_id": "YTjYj0GIAJlIdG7V1RaX"
+  },
+  {
+   "name": "sfx_click",
+   "session_id": "caWzkAZENLnwIusI7AEL"
+  },
+  {
+   "name": "sfx_match",
+   "session_id": "2fROszHlKkmfn5Hcl04I"
+  },
+  {
+   "name": "sfx_shatter",
+   "session_id": "ZqnPXLRmP8DodX73Sq60"
+  },
+  {
+   "name": "sfx_nomatch",
+   "session_id": "5HRxrikfilDifkfhwqM8"
+  },
+  {
+   "name": "sfx_relic",
+   "session_id": "Jwwqj4IW2jOAxXObLUig"
+  },
+  {
+   "name": "sfx_relic_fire",
+   "session_id": "Y0YGMaxVjFY3nOAo8o8c"
+  },
+  {
+   "name": "sfx_hurt",
+   "session_id": "epTTjnYmh8weFA0Hyz7H"
+  },
+  {
+   "name": "sfx_heal",
+   "session_id": "Xy00SFcfvcp2qzcOdDUl"
+  },
+  {
+   "name": "sfx_ward_block",
+   "session_id": "IMNDRnXiHJBuKsJndbiD"
+  },
+  {
+   "name": "sfx_turn_player",
+   "session_id": "BYaMBMQpqDQN8LcNCnvZ"
+  },
+  {
+   "name": "sfx_turn_enemy",
+   "session_id": "Pq7wBg2h5sHatUTVSqZM"
+  },
+  {
+   "name": "sfx_victory",
+   "session_id": "vZcLxjYyqKyTCLYb4Z7c"
+  },
+  {
+   "name": "sfx_defeat",
+   "session_id": "qyxhM2ZDt8QIxAcv3COC"
+  },
+  {
+   "name": "sfx_turn_player (v4.21 muted horn, take d of horn_a..d)",
+   "session_id": "kKjVUYzkRf5XtoYNq5qa",
+   "prompt": "A single soft, muted hunting horn call in the distance, warm and low, played gently, short rising two-note phrase, mellow and rounded, no reverb tail, fantasy game \"your turn\" cue, about 1.5 seconds"
+  },
+  {
+   "name": "sfx_foe_corrode (v4.22)",
+   "session_id": "dDEBIsPimfNxP61g4aUX"
+  },
+  {
+   "name": "sfx_foe_stonefist (v4.22)",
+   "session_id": "AEakPWAKKLU6HRnqKESG"
+  },
+  {
+   "name": "music_ch5 (v4.22, loop 21.69-149.20 s, -23 LUFS)",
+   "session_id": "cybxwj6uUgj3BLV23P1M"
+  },
+  {
+   "name": "sfx_stone_press (v4.23, take a of press_a..d; plays when a stone is picked)",
+   "session_id": "2BPKGr4Flf50KR6btql5"
+  }
+ ]
+}

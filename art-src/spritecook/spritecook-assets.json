@@ -1,0 +1,117 @@
+{
+ "project": "Everwood: Singing Stones (SpriteCook project 04d40e99-17b9-4107-8870-d322871b0a0c)",
+ "model": "gpt-image-2, quality low, 2 credits each",
+ "slice_with": "python3 tools/slice_spritecook_art.py art-src/spritecook .",
+ "assets": [
+  {
+   "asset_id": "baa21a39-54e8-41e5-b3a9-1fb970f7b34c",
+   "sha12": "dd4c3b52ee15",
+   "label": "gems_sheet.png"
+  },
+  {
+   "asset_id": "106b7cf0-ed09-438f-a5d5-744b92cc214d",
+   "sha12": "9ce9e583d00e",
+   "label": "relics_sheet.png"
+  },
+  {
+   "asset_id": "ba503b0e-b565-4612-a2cb-ab7cfde565a7",
+   "sha12": "7f7343dd18f2",
+   "label": "heroes_a.png"
+  },
+  {
+   "asset_id": "a8ea2177-0a58-44fa-9357-2747666262bc",
+   "sha12": "244aead823f2",
+   "label": "heroes_b.png"
+  },
+  {
+   "asset_id": "8abb0898-2569-4273-8a3f-a4c2cea6f7a8",
+   "sha12": "97bd90333e09",
+   "label": "scenes_a.png"
+  },
+  {
+   "asset_id": "e89e3475-78bd-4d86-aa0c-55001b4d4b00",
+   "sha12": "60a958c919bc",
+   "label": "scenes_b.png"
+  },
+  {
+   "asset_id": "c20c7948-2be1-45e7-bb45-8f1609ced16c",
+   "sha12": "407c7508b33e",
+   "label": "scenes_c.png"
+  },
+  {
+   "asset_id": "34097f41-bdff-4cda-9d05-f6df01ac91cf",
+   "sha12": "b3d6a87748e7",
+   "label": "backdrop_src.png"
+  },
+  {
+   "asset_id": "8cc40585-d9f0-4396-8ceb-7ea9459a2975",
+   "sha12": "2c4007f0c195",
+   "label": "scenes_d.png"
+  },
+  {
+   "asset_id": "f25e1b1c-e52d-42dc-8b95-5d864ca8aaa5",
+   "sha12": "0ac3b0ef1ddd",
+   "label": "ui_frames.png"
+  },
+  {
+   "asset_id": "68eb5893-c62f-4cc3-8bed-41ae50c0aeba",
+   "sha12": "a283ccb4a162",
+   "label": "backgrounds.png"
+  },
+  {
+   "asset_id": "28cae201-d6b9-4672-9485-ee2718282b97",
+   "sha12": "0d6a1d806e00",
+   "label": "title_art.png"
+  },
+  {
+   "asset_id": "1001fadd-a5b8-4650-ba77-a4e9815cec8e",
+   "sha12": "300a474b33e9",
+   "label": "map_ch1.png"
+  },
+  {
+   "asset_id": "af21a5da-2d35-4fd3-ab62-d0015b66950b",
+   "sha12": "f4c802a6d6b2",
+   "label": "map_ch2.png"
+  },
+  {
+   "asset_id": "f1873fe3-b7d8-44a3-9876-e22cbed7ace1",
+   "sha12": "d857a3906c3a",
+   "label": "map_ch3.png"
+  },
+  {
+   "asset_id": "fde6c8dc-30e5-44d9-a59f-52b708507956",
+   "sha12": "edf6d9be5a7c",
+   "label": "map_ch4.png"
+  },
+  {
+   "asset_id": "ac56f7ef-a998-490e-86f7-53a1f0eeaa7c",
+   "sha12": "4b7b3cade811",
+   "label": "border_frame.png"
+  },
+  {
+   "asset_id": "1a382747-ee76-44e0-891b-50fae57a7b33",
+   "sha12": "b5a5a32411b7",
+   "label": "charms.png"
+  },
+  {
+   "asset_id": "33ba6667-8d1f-47da-8b4b-6da2dc66f6bb",
+   "label": "scenes_e.png",
+   "note": "v4.22 Chapter 5; slice with tools/slice_ch5_art.py"
+  },
+  {
+   "asset_id": "6401b254-4b76-4afc-b00a-e79b84a7838f",
+   "label": "map_ch5.png",
+   "note": "v4.22 Chapter 5; slice with tools/slice_ch5_art.py"
+  },
+  {
+   "asset_id": "fabe87cc-7330-49d5-8b02-1106e445ed34",
+   "label": "backgrounds_b.png",
+   "note": "v4.22 Chapter 5; slice with tools/slice_ch5_art.py"
+  },
+  {
+   "asset_id": "7ad0f0e6-5bdd-4ad4-a3a0-c0872d81d60c",
+   "label": "charms_b.png",
+   "note": "v4.22 Chapter 5; slice with tools/slice_ch5_art.py"
+  }
+ ]
+}

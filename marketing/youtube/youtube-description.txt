@@ -1,0 +1,22 @@
+TITLE
+Everwood: Singing Stones | Match-3 RPG Gameplay
+
+DESCRIPTION
+Match stones, charge your heroes' spells, and travel the long road out of Everwood.
+
+Everwood: Singing Stones is a story-driven match-3 RPG. Pick three of five heroes. Each one draws power from a single colour of stone. Every foe feeds on its own stones, so starve it of them while you charge your own spells. Make a match of four or more for an extra turn. Then cross five chapters of maps, road skirmishes, bosses and the songs that open sealed doors.
+
+Play free in your browser (also on Windows and Mac):
+>> [paste your itch.io link here]
+
+Chapters
+0:00 Title and party
+0:16 Chapter 1: the Forest Road
+1:05 Chapter 5: the Great Span (boss)
+1:54 The Far Gate (a song puzzle)
+2:21 Chapter 5 complete
+
+Made with Godot. Art by SpriteCook and sound by ElevenLabs, directed by the developer.
+
+TAGS
+match-3, match 3 rpg, puzzle rpg, indie game, godot, fantasy game, browser game, itch.io, turn-based, puzzle game
